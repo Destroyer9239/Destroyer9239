@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Ronan
 
-<!--
-**Destroyer9239/Destroyer9239** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student in Arizona who builds local AI and robotics projects. I want to be an AI engineer.
 
-Here are some ideas to get you started:
+**What I'm working on**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Hazard detector](https://github.com/Destroyer9239/Research_Hazard_detector_-Project)**: a research prototype that spots obstacles with a camera and warns by sound, meant to help blind and low-vision people. First result: a smaller 8-bit version of its model runs about 1.75x faster and keeps nearly all its accuracy. Next up: measuring its distance estimates.
+- **[Hybrid AI Model](https://github.com/Destroyer9239/Hybrid_Ai_Model-releases)**: a desktop app for chatting and coding with AI models that run on your own computer.
+- **[The Shogun's Map](https://github.com/Destroyer9239/Shogun-s-Map)**: a daily geography game across five ages of Japan. [Play it](https://shogun-s-map.vercel.app).
+- **[Hexapod](https://github.com/Destroyer9239/hexaleg-robot-)**: walking code for a six-legged robot, running in simulation.
+
+**How I build:** I plan, direct and test the work, and use AI coding tools (mostly Claude Code) for much of the code.
+
+**Tools:** Python, TypeScript, React, C++/Arduino, Ollama, OpenCV, Blender
